@@ -1,0 +1,144 @@
+ENTRE LA NADA Y EL TODO
+DOCUMENTO DE CONCEPTO Y TECNOLOGÍAS
+Entorno de desarrollo y pruebas: lab_3d
+Fecha: 23 de diciembre de 2026
+
+============================================================
+1. IDEA Y DIRECCIÓN DEL PROYECTO
+============================================================
+
+ENTRE LA NADA Y EL TODO es una aventura 3D cinematográfica de ciencia ficción y exploración, concebida como una experiencia cooperativa y emocional para dos jugadores.
+
+La historia gira alrededor de un viaje por el espacio a bordo de NÉBULA-07, una nave que funciona como hogar y centro de operaciones. Desde ella se exploran distintos mundos que representan recuerdos reales de la relación de los protagonistas. El viaje también abre la posibilidad de crear nuevas experiencias y recuerdos juntos.
+
+La intención no es hacer un juego de romance convencional ni una historia de ciencia ficción genérica. Busca transmitir compañerismo, descubrimiento, curiosidad, intimidad y asombro, combinando momentos tranquilos con exploración, interacción, humor, misterio y aventura. Los elementos personales deben basarse en recuerdos y detalles reales; no se deben inventar acontecimientos de la relación.
+
+AMBIENTE
+El universo debe sentirse vasto, misterioso y acogedor a la vez. La nave NÉBULA-07 será un espacio íntimo, habitable y reconocible, en contraste con planetas y paisajes que despierten curiosidad. La puesta en escena debe dar espacio al silencio, la contemplación y los pequeños detalles, sin perder el sentido de aventura.
+
+DIRECCIÓN GRÁFICA: REFERENCIA FIREWATCH
+La intención visual toma como referencia Firewatch: entornos 3D estilizados, formas claras, composición cinematográfica, siluetas reconocibles, paletas de color cuidadas y uso expresivo de la luz y la atmósfera. Se busca una imagen artística y coherente, no realismo fotográfico ni una copia literal de sus escenarios o estilo.
+
+CALIDAD Y RENDIMIENTO: REFERENCIA OUTLAST
+Outlast funciona como referencia de calidad técnica, acabado visual y rendimiento: lograr una presentación 3D convincente, iluminación y materiales cuidados, animaciones sólidas y una experiencia estable. No es una referencia de género, terror, ambientación ni diseño artístico. El juego no pretende ser de horror ni copiar su apariencia.
+
+La meta es equilibrar una dirección artística estilizada con una ejecución técnica pulida y eficiente, escalable a equipos modestos.
+
+============================================================
+2. TECNOLOGÍAS 3D
+============================================================
+
+THREE.JS
+Biblioteca gráfica 3D central. Renderiza escenarios, personajes, cámaras, iluminación, materiales y efectos en el navegador.
+
+REACT THREE FIBER (R3F)
+Integra Three.js con React y permite construir escenas 3D mediante componentes.
+
+DREI
+Herramientas auxiliares para React Three Fiber, como controles, cámaras, iluminación y carga de modelos.
+
+============================================================
+3. APLICACIÓN Y PROGRAMACIÓN
+============================================================
+
+REACT 19
+Construcción de la interfaz y organización de la aplicación mediante componentes.
+
+TYPESCRIPT
+Lenguaje basado en JavaScript que añade tipado estático y ayuda a mantener el código.
+
+JAVASCRIPT
+Lenguaje utilizado para la lógica de la aplicación y sus sistemas.
+
+VITE
+Herramienta para ejecutar el servidor local de desarrollo y compilar la aplicación.
+
+NODE.JS
+Entorno de ejecución utilizado por las herramientas de desarrollo y las dependencias.
+
+============================================================
+4. MODELOS, FORMATOS Y ANIMACIÓN
+============================================================
+
+GLB / glTF 2.0
+Formatos principales para integrar modelos 3D, geometría, materiales, texturas, esqueletos y animaciones. GLB empaqueta los recursos en un archivo binario.
+
+GLTF TRANSFORM
+Herramientas para inspeccionar, transformar y optimizar archivos glTF/GLB.
+
+GLTF-VALIDATOR
+Herramienta para validar la estructura y conformidad de archivos glTF.
+
+FBX
+Formato de intercambio utilizado para modelos y datos de animación, incluidas capturas de movimiento.
+
+============================================================
+5. HERRAMIENTAS DE APOYO
+============================================================
+
+GOOGLE AI STUDIO / GEMINI
+Apoyo para generación de código, programación y tareas de desarrollo asistido.
+
+CLAUDE
+Apoyo para revisar, auditar y corregir código.
+
+GIT Y GITHUB
+Control de versiones y alojamiento del repositorio. Permiten registrar cambios, recuperar versiones y mantener el historial del proyecto.
+
+============================================================
+6. ARQUITECTURA GENERAL
+============================================================
+
+- React 19 + TypeScript: interfaz y lógica de aplicación.
+- React Three Fiber + Drei: integración y construcción de escenas 3D.
+- Three.js: renderizado gráfico.
+- GLB / glTF: personajes, escenarios, objetos, esqueletos y animaciones.
+- Vite + Node.js: desarrollo, ejecución local y compilación.
+- glTF Transform + gltf-validator: procesamiento y validación de recursos 3D.
+- Git + GitHub: control de versiones.
+
+El proyecto principal es ENTRE LA NADA Y EL TODO. lab_3d es únicamente el entorno actual de pruebas y desarrollo; no es el nombre del videojuego.
+
+============================================================
+7. SISTEMAS POR DESARROLLAR Y VALIDAR
+============================================================
+
+La presencia de estas tecnologías no significa que todos los sistemas del juego estén terminados. Entre los sistemas que deben desarrollarse e integrarse están:
+
+- Movimiento, interacción y cámaras.
+- Animación y rigging de personajes.
+- Iluminación, materiales y efectos visuales.
+- Física, colisiones y comportamiento de objetos.
+- Audio y diseño sonoro.
+- Misiones, exploración y progresión.
+- Cooperativo para dos jugadores.
+- Optimización y opciones de calidad gráfica.
+
+Cada sistema debe probarse antes de considerarse terminado.
+
+============================================================
+8. OBJETIVO TÉCNICO
+============================================================
+
+Conseguir una aventura 3D estilizada y cinematográfica, con escenarios atractivos, personajes expresivos, animaciones fluidas y rendimiento estable.
+
+La optimización debe contemplar modelos y esqueletos eficientes, texturas adecuadas, control de sombras y efectos, niveles de detalle (LOD), descarte de elementos fuera de cámara (culling) y mediciones de FPS, memoria y tiempos de carga.
+
+La calidad y el rendimiento reales deben comprobarse en el hardware objetivo. No se deben dar por alcanzados sin pruebas.
+
+============================================================
+9. RESUMEN
+============================================================
+
+Concepto: aventura 3D cinematográfica de ciencia ficción, exploración y cooperación para dos jugadores.
+Centro de la experiencia: NÉBULA-07 y mundos vinculados a recuerdos reales y nuevas experiencias.
+Dirección gráfica: estilización, color y composición ambiental inspirados en Firewatch.
+Referencia técnica: calidad de acabado y rendimiento de Outlast, sin adoptar su género ni estética de terror.
+Tecnología 3D: Three.js, React Three Fiber y Drei.
+Aplicación: React 19, TypeScript, JavaScript, Vite y Node.js.
+Recursos 3D: GLB/glTF 2.0 y FBX.
+Procesamiento y validación: glTF Transform y gltf-validator.
+Apoyo de desarrollo: Google AI Studio/Gemini y Claude.
+Versionado: Git y GitHub.
+
+Este documento resume el concepto, la dirección visual y la base tecnológica de ENTRE LA NADA Y EL TODO. Debe actualizarse cuando cambien las decisiones del proyecto.

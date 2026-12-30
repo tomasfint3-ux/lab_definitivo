@@ -1,0 +1,6 @@
+{
+  "name": "Laboratorio 3D — Sofía",
+  "description": "Laboratorio interactivo de personajes humanos en Three.js y React Three Fiber para ENTRE LA NADA Y EL TODO (NÉBULA-07). Carga GLB, GLTF, VRM y animaciones VRMA, con presets de iluminación, inspector PBR, rig, regla de 145 cm y puente a Phaser 3.90.0.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
